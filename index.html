@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="A local-first ULTRAKILL save file workbench.">
+  <title>ULTRAKILL Save Forge</title>
+  <link rel="stylesheet" href="src/styles.css">
+  <script src="src/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./"><span class="brand-mark">U</span><span>ULTRAKILL <b>SAVE FORGE</b></span></a>
+    <span class="local-pill"><i></i> LOCAL FILE MODE</span>
+  </header>
+  <main class="shell">
+    <section class="hero">
+      <p class="eyebrow">SAVE FILE WORKBENCH</p>
+      <h1>Forge your <span>progress.</span></h1>
+      <p class="intro">Inspect and prepare ULTRAKILL save files in your browser. Your selected file stays on your device.</p>
+    </section>
+    <section class="workspace">
+      <div class="section-head"><div><p class="eyebrow">01 / IMPORT</p><h2>Open a save file</h2></div><span class="step">.BEPIS</span></div>
+      <label class="dropzone" id="dropzone" for="file-input">
+        <span class="upload-icon">↑</span>
+        <strong>Drop a .bepis file here</strong>
+        <span>or <u>browse files</u> on this device</span>
+        <small>Nothing is uploaded to a server.</small>
+      </label>
+      <input id="file-input" type="file" accept=".bepis,application/octet-stream">
+      <div id="file-status" class="status" role="status" aria-live="polite">No file selected.</div>
+      <div id="file-details" class="file-details" hidden>
+        <div><span class="muted">FILE</span><strong id="file-name">—</strong></div>
+        <div><span class="muted">SIZE</span><strong id="file-size">—</strong></div>
+        <div><span class="muted">FORMAT CHECK</span><strong id="file-format">Not verified</strong></div>
+        <button id="download-copy" class="button secondary" type="button">Download original copy</button>
+      </div>
+    </section>
+    <section class="workspace locked">
+      <div class="section-head"><div><p class="eyebrow">02 / EDIT</p><h2>Save configuration</h2></div><span class="step">IN DEVELOPMENT</span></div>
+      <p class="muted">Progression editing and new-save generation will be enabled after the BinaryFormatter / NRBF structure is implemented and tested against real save files.</p>
+      <div class="feature-grid"><div><b>Progression</b><span>Levels and ranks</span></div><div><b>Loadout</b><span>Weapons and unlocks</span></div><div><b>New save</b><span>Generate from scratch</span></div></div>
+    </section>
+    <footer><span>ULTRAKILL Save Forge</span><span>Browser-side prototype · No server upload</span></footer>
+  </main>
+</body>
+</html>
